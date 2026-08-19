@@ -1,0 +1,5 @@
+# External source assets are stored through Git LFS. Git keeps small pointers.
+data/sources/** filter=lfs diff=lfs merge=lfs -text
+
+# Keep documentation in the source tree readable in regular Git.
+data/sources/**/README.md -filter -diff -merge text

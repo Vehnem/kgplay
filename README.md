@@ -1,0 +1,97 @@
+# Knowledge Graph Playground
+
+An educational playground for exploring knowledge graph models, data integration,
+design patterns, engineering techniques, and practical use cases through small,
+focused examples.
+
+This repository is not intended to archive complete datasets such as DBpedia.
+Examples should use compact, representative data that is easy to understand,
+run, and modify locally.
+
+## Source assets and Git LFS
+
+Input files placed under `data/sources/` are managed with
+[Git Large File Storage](https://git-lfs.com/). Models, queries, documentation,
+and small hand-written examples outside that directory remain regular Git files.
+
+After cloning the repository, install Git LFS and fetch the source assets:
+
+```sh
+git lfs install
+git lfs pull
+```
+
+Git LFS stores lightweight pointers in Git, but the source assets themselves are
+still versioned. Replacing a source file and pushing it creates another LFS
+object; old objects may continue to count toward storage until they are removed
+from the repository's history and pruned by the LFS host.
+
+## Repository layout
+
+```text
+data/
+├── sources/          External input data (Git LFS)
+├── configs/          Configuration for knowledge graph tools
+├── seeds/            Minimal graphs used to start examples
+│   ├── rdf/
+│   ├── rdf-star/
+│   └── property-graph/
+├── examples/         Curated educational knowledge graphs
+│   ├── knowledge-graphs/
+│   └── design-patterns/
+└── ontologies/       Example vocabularies, schemas, and ontologies
+```
+
+The same concept may be represented in multiple formats so that models and
+serialization choices can be compared directly.
+
+## Models
+
+- RDF
+- RDF-star
+- RDF reification
+- RDF named graphs
+- Property graphs
+- Hypergraphs
+- Temporal knowledge graphs
+- Geospatial knowledge graphs
+
+## Data integration
+
+Examples of turning different source formats into connected knowledge:
+
+- Text
+- Images
+- Tables and CSV files
+- JSON and APIs
+- Existing graph datasets
+- Multiple versions of a source
+
+## Design patterns
+
+Reusable approaches for identifiers, provenance, relationships, n-ary facts,
+time, location, versioning, and other common modeling problems.
+
+## Engineering
+
+- Parsing and transformation
+- Entity resolution and linking
+- Validation and quality checks
+- Querying
+- Visualization
+- Comparing graph versions and producing diffs
+
+## Examples
+
+Small, self-contained knowledge graphs that demonstrate individual concepts and
+allow different models or approaches to be compared.
+
+## Use cases
+
+Practical demonstrations of how knowledge graphs support integration, discovery,
+search, reasoning, analytics, and explainable applications.
+
+## See also
+
+Links to useful tools, standards, datasets, and further learning material will be
+collected here as the playground grows.
