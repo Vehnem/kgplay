@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the concepts, contexts, and documents in the Knowledge Graph Playground.">
+  <title>Knowledge Graph Playground</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/graph.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Knowledge Graph Playground home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>KG <em>Playground</em></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="README.html">Docs</a>
+      <a href="https://github.com/Vehnem/kgplay">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">A map of the repository</p>
+      <h1>Explore knowledge<br><span>as a graph.</span></h1>
+      <p class="lede">See how documents, contexts, and concepts connect across the Knowledge Graph Playground. Select any node to follow its relationships.</p>
+      <div class="stats" aria-label="Graph statistics">
+        <span><strong id="node-count">—</strong> nodes</span>
+        <span><strong id="edge-count">—</strong> relationships</span>
+      </div>
+    </section>
+
+    <section class="explorer" aria-label="Repository graph explorer">
+      <div class="graph-toolbar">
+        <label class="search">
+          <span class="sr-only">Search graph</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="search" type="search" placeholder="Find a concept or document…" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <button id="reset" class="icon-button" type="button" title="Reset graph view" aria-label="Reset graph view">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M20 20v-6h-6"></path><path d="M5.5 15a7 7 0 0 0 11.8 2.5L20 14M4 10l2.7-3.5A7 7 0 0 1 18.5 9"></path></svg>
+        </button>
+      </div>
+
+      <div class="graph-shell">
+        <svg id="graph" role="img" aria-label="Interactive graph of repository documents and concepts"></svg>
+        <div id="loading" class="loading"><span></span>Building the map…</div>
+        <div class="zoom-controls" aria-label="Graph zoom controls">
+          <button data-zoom="in" aria-label="Zoom in">+</button>
+          <button data-zoom="out" aria-label="Zoom out">−</button>
+        </div>
+        <div class="legend" aria-label="Node type legend">
+          <button data-filter="context"><i class="context"></i>Context</button>
+          <button data-filter="document"><i class="document"></i>Document</button>
+          <button data-filter="concept"><i class="concept"></i>Concept</button>
+        </div>
+        <aside id="details" class="details" aria-live="polite">
+          <button id="close-details" class="details-close" aria-label="Close details">×</button>
+          <p class="details-type">Start exploring</p>
+          <h2>The repository, connected</h2>
+          <p>Select a node to see what it represents and which ideas surround it. Drag to rearrange; scroll or pinch to zoom.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="about">
+      <p class="eyebrow">How to read the map</p>
+      <div class="about-grid">
+        <h2>Structure becomes<br>part of the story.</h2>
+        <div>
+          <p>The map is generated directly from this repository. Folders become contexts, Markdown pages become documents, and recurring subjects become concepts.</p>
+          <p>Connections capture containment, documentation links, and concept mentions. As the repository grows, the map grows with it.</p>
+          <a class="text-link" href="README.html">Read the documentation <span>→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Knowledge Graph Playground</span><span>Generated from the repository itself · <span id="year"></span></span></footer>
+  <script src="assets/graph.js" defer></script>
+</body>
+</html>

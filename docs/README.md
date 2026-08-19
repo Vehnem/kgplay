@@ -1,5 +1,7 @@
 # Knowledge graph documentation
 
+[Explore this documentation as an interactive knowledge graph.](./)
+
 This is the main educational documentation for the playground. It explains how
 knowledge graph modeling and integration choices change according to:
 

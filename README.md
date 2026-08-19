@@ -55,6 +55,23 @@ Start with [`docs/`](docs/) for explanations and comparisons. The corresponding
 source files, configurations, seed graphs, ontologies, and runnable examples are
 kept under [`data/`](data/).
 
+## Documentation site
+
+The documentation is published as an interactive repository knowledge graph at
+[`vehnem.github.io/kgplay`](https://vehnem.github.io/kgplay/). The graph connects
+the repository's contexts, Markdown documents, links, and recurring concepts.
+
+Graph data is generated without third-party dependencies:
+
+```sh
+python3 scripts/build_knowledge_graph.py
+```
+
+The GitHub Pages workflow regenerates the graph on every deployment, so changes
+to the documentation are reflected automatically. In the repository settings,
+set **Pages → Build and deployment → Source** to **GitHub Actions** once before
+the first deployment.
+
 ## Models
 
 - RDF

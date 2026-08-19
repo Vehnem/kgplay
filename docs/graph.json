@@ -1,0 +1,1193 @@
+{
+  "meta": {
+    "title": "Repository knowledge graph",
+    "nodeCount": 54,
+    "edgeCount": 142,
+    "types": {
+      "repository": 1,
+      "context": 12,
+      "document": 26,
+      "concept": 15
+    }
+  },
+  "nodes": [
+    {
+      "id": "repo:kgplay",
+      "label": "Knowledge Graph Playground",
+      "type": "repository",
+      "description": "An educational playground for knowledge graph models, integration, design, and use cases.",
+      "href": "https://github.com/Vehnem/kgplay"
+    },
+    {
+      "id": "context:docs",
+      "label": "Documentation",
+      "type": "context",
+      "description": "Documentation and learning paths"
+    },
+    {
+      "id": "context:docs/models",
+      "label": "Models",
+      "type": "context",
+      "description": "Graph data models and representation choices"
+    },
+    {
+      "id": "context:docs/integration",
+      "label": "Integration",
+      "type": "context",
+      "description": "Turning source material into connected knowledge"
+    },
+    {
+      "id": "context:docs/design",
+      "label": "Design",
+      "type": "context",
+      "description": "Identity, relationships, provenance, and evolution"
+    },
+    {
+      "id": "context:docs/use-cases",
+      "label": "Use cases",
+      "type": "context",
+      "description": "Problems approached with knowledge graphs"
+    },
+    {
+      "id": "context:docs/comparisons",
+      "label": "Comparisons",
+      "type": "context",
+      "description": "Side-by-side approaches and trade-offs"
+    },
+    {
+      "id": "context:data",
+      "label": "Data",
+      "type": "context",
+      "description": "Small artifacts supporting the documentation"
+    },
+    {
+      "id": "context:data/sources",
+      "label": "Sources",
+      "type": "context",
+      "description": "External input data"
+    },
+    {
+      "id": "context:data/configs",
+      "label": "Configurations",
+      "type": "context",
+      "description": "Knowledge graph tool configuration"
+    },
+    {
+      "id": "context:data/seeds",
+      "label": "Seeds",
+      "type": "context",
+      "description": "Minimal starting graphs"
+    },
+    {
+      "id": "context:data/examples",
+      "label": "Examples",
+      "type": "context",
+      "description": "Curated educational graphs"
+    },
+    {
+      "id": "context:data/ontologies",
+      "label": "Ontologies",
+      "type": "context",
+      "description": "Example vocabularies and schemas"
+    },
+    {
+      "id": "doc:README.md",
+      "label": "Knowledge Graph Playground",
+      "type": "document",
+      "path": "README.md",
+      "description": "An educational playground for exploring knowledge graph models, data integration,",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/README.md"
+    },
+    {
+      "id": "doc:data/README.md",
+      "label": "Data",
+      "type": "document",
+      "path": "data/README.md",
+      "description": "This directory contains the inputs and curated graph artifacts used throughout",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/README.md"
+    },
+    {
+      "id": "doc:data/configs/README.md",
+      "label": "Tool configurations",
+      "type": "document",
+      "path": "data/configs/README.md",
+      "description": "Configuration for knowledge graph tools belongs here. Group files by tool and",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/configs/README.md"
+    },
+    {
+      "id": "doc:data/examples/README.md",
+      "label": "Examples",
+      "type": "document",
+      "path": "data/examples/README.md",
+      "description": "Curated, self-contained examples belong here. Each example should explain its",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/examples/README.md"
+    },
+    {
+      "id": "doc:data/examples/design-patterns/README.md",
+      "label": "Design patterns",
+      "type": "document",
+      "path": "data/examples/design-patterns/README.md",
+      "description": "Focused examples of modeling patterns such as provenance, n-ary relations,",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/examples/design-patterns/README.md"
+    },
+    {
+      "id": "doc:data/examples/knowledge-graphs/README.md",
+      "label": "Example knowledge graphs",
+      "type": "document",
+      "path": "data/examples/knowledge-graphs/README.md",
+      "description": "Small end-to-end knowledge graphs organized by domain or use case. When useful,",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/examples/knowledge-graphs/README.md"
+    },
+    {
+      "id": "doc:data/ontologies/README.md",
+      "label": "Ontologies",
+      "type": "document",
+      "path": "data/ontologies/README.md",
+      "description": "Small example vocabularies, schemas, shapes, and ontologies belong here. Include",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/ontologies/README.md"
+    },
+    {
+      "id": "doc:data/seeds/README.md",
+      "label": "Seed knowledge graphs",
+      "type": "document",
+      "path": "data/seeds/README.md",
+      "description": "Seed graphs are minimal, reusable starting points for exercises and examples.",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/seeds/README.md"
+    },
+    {
+      "id": "doc:data/seeds/property-graph/README.md",
+      "label": "Property graph seeds",
+      "type": "document",
+      "path": "data/seeds/property-graph/README.md",
+      "description": "Minimal property graphs represented as Cypher, Gremlin, GraphSON, CSV import",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/seeds/property-graph/README.md"
+    },
+    {
+      "id": "doc:data/seeds/rdf/README.md",
+      "label": "RDF seeds",
+      "type": "document",
+      "path": "data/seeds/rdf/README.md",
+      "description": "Minimal RDF graphs in serializations such as Turtle, TriG, N-Triples, JSON-LD,",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/seeds/rdf/README.md"
+    },
+    {
+      "id": "doc:data/seeds/rdf-star/README.md",
+      "label": "RDF-star seeds",
+      "type": "document",
+      "path": "data/seeds/rdf-star/README.md",
+      "description": "Minimal RDF-star graphs demonstrating statements about statements and related",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/seeds/rdf-star/README.md"
+    },
+    {
+      "id": "doc:data/sources/README.md",
+      "label": "Sources",
+      "type": "document",
+      "path": "data/sources/README.md",
+      "description": "External and generated input assets belong here and are stored with Git LFS.",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/data/sources/README.md"
+    },
+    {
+      "id": "doc:docs/README.md",
+      "label": "Knowledge graph documentation",
+      "type": "document",
+      "path": "docs/README.md",
+      "description": "[Explore this documentation as an interactive knowledge graph.](./)",
+      "href": "https://github.com/Vehnem/kgplay/blob/main/docs/README.md"
+    },
+    {
+      "id": "doc:docs/comparisons/README.md",
+      "label": "Comparisons",
+      "type": "document",
+      "path": "docs/comparisons/README.md",
+      "description": "This section provides side-by-side case studies connecting source data,",
+      "href": "comparisons/"
+    },
+    {
+      "id": "doc:docs/design/README.md",
+      "label": "Target knowledge graph design",
+      "type": "document",
+      "path": "docs/design/README.md",
+      "description": "This section covers how use cases and target models influence graph design.",
+      "href": "design/"
+    },
+    {
+      "id": "doc:docs/integration/README.md",
+      "label": "Knowledge graph integration",
+      "type": "document",
+      "path": "docs/integration/README.md",
+      "description": "This section explains how source characteristics affect extraction, mapping,",
+      "href": "integration/"
+    },
+    {
+      "id": "doc:docs/models/README.md",
+      "label": "Knowledge graph models",
+      "type": "document",
+      "path": "docs/models/README.md",
+      "description": "This section compares the semantics, structure, and practical trade-offs of",
+      "href": "models/"
+    },
+    {
+      "id": "doc:docs/use-cases/README.md",
+      "label": "Knowledge graph use cases",
+      "type": "document",
+      "path": "docs/use-cases/README.md",
+      "description": "This section starts with target problems that knowledge graphs can help solve.",
+      "href": "use-cases/"
+    },
+    {
+      "id": "doc:docs/use-cases/data-lineage.md",
+      "label": "Data lineage and provenance",
+      "type": "document",
+      "path": "docs/use-cases/data-lineage.md",
+      "description": "Explain where a dataset or value originated, which transformations affected it,",
+      "href": "use-cases/data-lineage.html"
+    },
+    {
+      "id": "doc:docs/use-cases/dependency-impact.md",
+      "label": "Dependency and impact analysis",
+      "type": "document",
+      "path": "docs/use-cases/dependency-impact.md",
+      "description": "Determine which software, services, processes, teams, products, or customers may",
+      "href": "use-cases/dependency-impact.html"
+    },
+    {
+      "id": "doc:docs/use-cases/entity-360.md",
+      "label": "Entity 360 and data integration",
+      "type": "document",
+      "path": "docs/use-cases/entity-360.md",
+      "description": "Create a coherent view of a customer, product, supplier, organization, or other",
+      "href": "use-cases/entity-360.html"
+    },
+    {
+      "id": "doc:docs/use-cases/fraud-investigation.md",
+      "label": "Fraud investigation",
+      "type": "document",
+      "path": "docs/use-cases/fraud-investigation.md",
+      "description": "Find suspicious coordination, concealed relationships, or repeated behavior",
+      "href": "use-cases/fraud-investigation.html"
+    },
+    {
+      "id": "doc:docs/use-cases/knowledge-grounded-qa.md",
+      "label": "Knowledge-grounded question answering",
+      "type": "document",
+      "path": "docs/use-cases/knowledge-grounded-qa.md",
+      "description": "Answer domain questions using structured, traceable evidence rather than relying",
+      "href": "use-cases/knowledge-grounded-qa.html"
+    },
+    {
+      "id": "doc:docs/use-cases/recommendations.md",
+      "label": "Recommendation systems",
+      "type": "document",
+      "path": "docs/use-cases/recommendations.md",
+      "description": "Recommend products, media, people, learning material, or next actions using more",
+      "href": "use-cases/recommendations.html"
+    },
+    {
+      "id": "doc:docs/use-cases/root-cause-analysis.md",
+      "label": "Root-cause analysis",
+      "type": "document",
+      "path": "docs/use-cases/root-cause-analysis.md",
+      "description": "Help an operator move from symptoms and alerts to plausible causes in a complex",
+      "href": "use-cases/root-cause-analysis.html"
+    },
+    {
+      "id": "doc:docs/use-cases/semantic-search.md",
+      "label": "Semantic search and discovery",
+      "type": "document",
+      "path": "docs/use-cases/semantic-search.md",
+      "description": "Retrieve relevant information when users and sources use different terms,",
+      "href": "use-cases/semantic-search.html"
+    },
+    {
+      "id": "concept:knowledge-graph",
+      "label": "Knowledge graphs",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Knowledge graphs."
+    },
+    {
+      "id": "concept:rdf",
+      "label": "RDF",
+      "type": "concept",
+      "description": "Concept discussed across the repository: RDF."
+    },
+    {
+      "id": "concept:rdf-star",
+      "label": "RDF-star",
+      "type": "concept",
+      "description": "Concept discussed across the repository: RDF-star."
+    },
+    {
+      "id": "concept:property-graph",
+      "label": "Property graphs",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Property graphs."
+    },
+    {
+      "id": "concept:hypergraph",
+      "label": "Hypergraphs",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Hypergraphs."
+    },
+    {
+      "id": "concept:ontology",
+      "label": "Ontologies",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Ontologies."
+    },
+    {
+      "id": "concept:provenance",
+      "label": "Provenance",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Provenance."
+    },
+    {
+      "id": "concept:identity",
+      "label": "Identity resolution",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Identity resolution."
+    },
+    {
+      "id": "concept:temporal",
+      "label": "Temporal modeling",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Temporal modeling."
+    },
+    {
+      "id": "concept:validation",
+      "label": "Validation",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Validation."
+    },
+    {
+      "id": "concept:integration",
+      "label": "Data integration",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Data integration."
+    },
+    {
+      "id": "concept:querying",
+      "label": "Querying & traversal",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Querying & traversal."
+    },
+    {
+      "id": "concept:reasoning",
+      "label": "Reasoning",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Reasoning."
+    },
+    {
+      "id": "concept:schema",
+      "label": "Schemas",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Schemas."
+    },
+    {
+      "id": "concept:visualization",
+      "label": "Visualization",
+      "type": "concept",
+      "description": "Concept discussed across the repository: Visualization."
+    }
+  ],
+  "edges": [
+    {
+      "source": "repo:kgplay",
+      "target": "context:docs",
+      "type": "contains"
+    },
+    {
+      "source": "context:docs",
+      "target": "context:docs/models",
+      "type": "contains"
+    },
+    {
+      "source": "context:docs",
+      "target": "context:docs/integration",
+      "type": "contains"
+    },
+    {
+      "source": "context:docs",
+      "target": "context:docs/design",
+      "type": "contains"
+    },
+    {
+      "source": "context:docs",
+      "target": "context:docs/use-cases",
+      "type": "contains"
+    },
+    {
+      "source": "context:docs",
+      "target": "context:docs/comparisons",
+      "type": "contains"
+    },
+    {
+      "source": "repo:kgplay",
+      "target": "context:data",
+      "type": "contains"
+    },
+    {
+      "source": "context:data",
+      "target": "context:data/sources",
+      "type": "contains"
+    },
+    {
+      "source": "context:data",
+      "target": "context:data/configs",
+      "type": "contains"
+    },
+    {
+      "source": "context:data",
+      "target": "context:data/seeds",
+      "type": "contains"
+    },
+    {
+      "source": "context:data",
+      "target": "context:data/examples",
+      "type": "contains"
+    },
+    {
+      "source": "context:data",
+      "target": "context:data/ontologies",
+      "type": "contains"
+    },
+    {
+      "source": "repo:kgplay",
+      "target": "doc:README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data",
+      "target": "doc:data/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/configs",
+      "target": "doc:data/configs/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/examples",
+      "target": "doc:data/examples/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/examples",
+      "target": "doc:data/examples/design-patterns/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/examples",
+      "target": "doc:data/examples/knowledge-graphs/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/ontologies",
+      "target": "doc:data/ontologies/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/seeds",
+      "target": "doc:data/seeds/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/seeds",
+      "target": "doc:data/seeds/property-graph/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/seeds",
+      "target": "doc:data/seeds/rdf/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/seeds",
+      "target": "doc:data/seeds/rdf-star/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:data/sources",
+      "target": "doc:data/sources/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs",
+      "target": "doc:docs/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/comparisons",
+      "target": "doc:docs/comparisons/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/design",
+      "target": "doc:docs/design/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/integration",
+      "target": "doc:docs/integration/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/models",
+      "target": "doc:docs/models/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/use-cases",
+      "target": "doc:docs/use-cases/README.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/use-cases",
+      "target": "doc:docs/use-cases/data-lineage.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/use-cases",
+      "target": "doc:docs/use-cases/dependency-impact.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/use-cases",
+      "target": "doc:docs/use-cases/entity-360.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/use-cases",
+      "target": "doc:docs/use-cases/fraud-investigation.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/use-cases",
+      "target": "doc:docs/use-cases/knowledge-grounded-qa.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/use-cases",
+      "target": "doc:docs/use-cases/recommendations.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/use-cases",
+      "target": "doc:docs/use-cases/root-cause-analysis.md",
+      "type": "documents"
+    },
+    {
+      "source": "context:docs/use-cases",
+      "target": "doc:docs/use-cases/semantic-search.md",
+      "type": "documents"
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 5
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:rdf",
+      "type": "mentions",
+      "weight": 4
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:rdf-star",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:ontology",
+      "type": "mentions",
+      "weight": 3
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:validation",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:integration",
+      "type": "mentions",
+      "weight": 6
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:querying",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:reasoning",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:schema",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:README.md",
+      "target": "concept:visualization",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:README.md",
+      "target": "doc:docs/README.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:README.md",
+      "target": "doc:data/README.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:data/README.md",
+      "target": "concept:ontology",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:data/README.md",
+      "target": "concept:schema",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:data/configs/README.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:data/examples/design-patterns/README.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:data/examples/design-patterns/README.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:data/examples/knowledge-graphs/README.md",
+      "target": "concept:rdf",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:data/examples/knowledge-graphs/README.md",
+      "target": "concept:rdf-star",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:data/ontologies/README.md",
+      "target": "concept:ontology",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:data/ontologies/README.md",
+      "target": "concept:validation",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:data/ontologies/README.md",
+      "target": "concept:schema",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:data/seeds/property-graph/README.md",
+      "target": "concept:property-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:data/seeds/rdf/README.md",
+      "target": "concept:rdf",
+      "type": "mentions",
+      "weight": 3
+    },
+    {
+      "source": "doc:data/seeds/rdf-star/README.md",
+      "target": "concept:rdf-star",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:data/sources/README.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 4
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:rdf",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:rdf-star",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:ontology",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:validation",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:integration",
+      "type": "mentions",
+      "weight": 4
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:querying",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "concept:schema",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "doc:docs/models/README.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "doc:docs/integration/README.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "doc:docs/design/README.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "doc:docs/use-cases/README.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/README.md",
+      "target": "doc:docs/comparisons/README.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/comparisons/README.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/comparisons/README.md",
+      "target": "concept:rdf",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/comparisons/README.md",
+      "target": "concept:rdf-star",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/comparisons/README.md",
+      "target": "concept:property-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/comparisons/README.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/comparisons/README.md",
+      "target": "concept:integration",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/design/README.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/design/README.md",
+      "target": "concept:ontology",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/design/README.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/design/README.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/design/README.md",
+      "target": "concept:validation",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/design/README.md",
+      "target": "concept:schema",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/integration/README.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/integration/README.md",
+      "target": "concept:ontology",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/integration/README.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/integration/README.md",
+      "target": "concept:validation",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/integration/README.md",
+      "target": "concept:integration",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/integration/README.md",
+      "target": "concept:schema",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/models/README.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/models/README.md",
+      "target": "concept:rdf",
+      "type": "mentions",
+      "weight": 5
+    },
+    {
+      "source": "doc:docs/models/README.md",
+      "target": "concept:rdf-star",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/models/README.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 4
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "concept:identity",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "concept:integration",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "concept:querying",
+      "type": "mentions",
+      "weight": 3
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "concept:reasoning",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "concept:schema",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "doc:docs/use-cases/recommendations.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "doc:docs/use-cases/semantic-search.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "doc:docs/use-cases/entity-360.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "doc:docs/use-cases/fraud-investigation.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "doc:docs/use-cases/dependency-impact.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "doc:docs/use-cases/data-lineage.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "doc:docs/use-cases/root-cause-analysis.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/use-cases/README.md",
+      "target": "doc:docs/use-cases/knowledge-grounded-qa.md",
+      "type": "links-to"
+    },
+    {
+      "source": "doc:docs/use-cases/data-lineage.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/data-lineage.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 6
+    },
+    {
+      "source": "doc:docs/use-cases/data-lineage.md",
+      "target": "concept:querying",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/dependency-impact.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/dependency-impact.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/entity-360.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/entity-360.md",
+      "target": "concept:ontology",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/entity-360.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/entity-360.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/entity-360.md",
+      "target": "concept:integration",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/use-cases/entity-360.md",
+      "target": "concept:schema",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/use-cases/fraud-investigation.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/fraud-investigation.md",
+      "target": "concept:querying",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/knowledge-grounded-qa.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/knowledge-grounded-qa.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 2
+    },
+    {
+      "source": "doc:docs/use-cases/knowledge-grounded-qa.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/recommendations.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/recommendations.md",
+      "target": "concept:querying",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/root-cause-analysis.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/root-cause-analysis.md",
+      "target": "concept:temporal",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/semantic-search.md",
+      "target": "concept:knowledge-graph",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/semantic-search.md",
+      "target": "concept:provenance",
+      "type": "mentions",
+      "weight": 1
+    },
+    {
+      "source": "doc:docs/use-cases/semantic-search.md",
+      "target": "concept:querying",
+      "type": "mentions",
+      "weight": 1
+    }
+  ]
+}
