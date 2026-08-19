@@ -29,6 +29,11 @@ from the repository's history and pruned by the LFS host.
 ## Repository layout
 
 ```text
+docs/                   Main educational documentation
+├── models/             Differences between graph models
+├── integration/        Source-to-graph integration approaches
+├── design/             Target graph design decisions and patterns
+└── comparisons/        Side-by-side approaches and trade-offs
 data/
 ├── sources/          External input data (Git LFS)
 ├── configs/          Configuration for knowledge graph tools
@@ -44,6 +49,10 @@ data/
 
 The same concept may be represented in multiple formats so that models and
 serialization choices can be compared directly.
+
+Start with [`docs/`](docs/) for explanations and comparisons. The corresponding
+source files, configurations, seed graphs, ontologies, and runnable examples are
+kept under [`data/`](data/).
 
 ## Models
 
