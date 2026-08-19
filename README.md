@@ -33,6 +33,7 @@ docs/                   Main educational documentation
 ├── models/             Differences between graph models
 ├── integration/        Source-to-graph integration approaches
 ├── design/             Target graph design decisions and patterns
+├── use-cases/          Problems that knowledge graphs can help solve
 └── comparisons/        Side-by-side approaches and trade-offs
 data/
 ├── sources/          External input data (Git LFS)

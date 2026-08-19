@@ -18,6 +18,8 @@ knowledge graph modeling and integration choices change according to:
   existing graphs can be transformed and linked.
 - [Design](design/) covers decisions about identity, relationships, provenance,
   schemas, ontologies, constraints, and evolution.
+- [Use cases](use-cases/) starts with target problems and works backward to the
+  graph, integration, and query capabilities needed to solve them.
 - [Comparisons](comparisons/) brings source, model, design, and implementation
   choices together in side-by-side examples.
 
